@@ -8,6 +8,6 @@
 * Data Sources
     * [Identification and Justification](Data-Source-Identification-and-Justification)
     * [Collection Strategies](Data-Source-Collection-Strategies)
-* [References](References)
 * [Milestones](Milestones)
+* [References](References)
 * [About Us](About-Us)
