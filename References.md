@@ -19,3 +19,7 @@
 [10] CYBER ATTACK INSURANCE (CAI). https://www.pitsasinsurances.com/en/article/cyber-attack-insurances/
 
 [11] Zorabedian, John. (2020, July 28) "What’s New in the 2020 Cost of a Data Breach Report". https://securityintelligence.com/posts/whats-new-2020-cost-of-a-data-breach-report/
+
+[12] Crane, Casey. (2019, July 24) "20 Phishing Statistics to Keep You from Getting Hooked in 2019" https://www.thesslstore.com/blog/20-phishing-statistics-to-keep-you-from-getting-hooked-in-2019/
+
+[13] PhishTank > Developer Information. https://www.phishtank.com/developer_info.php
